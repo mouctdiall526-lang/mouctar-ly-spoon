@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f7f6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 400px;
+    z-index: 10;
+}
+
+.logo {
+    background: #1a2a6c; /* Bleu pro */
+    color: #f1c40f; /* Or */
+    width: 125px;
+    height: 60px;
+    line-height: 60px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+h1 {
+    color: #1a2a6c;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.signature {
+    margin-top: 25px;
+    font-style: italic;
+    color: #1a2a6c;
+    font-weight: bold;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #f1c40f;
+    border: none;
+    border-radius: 25px;
+    color: #1a2a6c;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+@keyframes{
+    rotate(360degre)
+}
